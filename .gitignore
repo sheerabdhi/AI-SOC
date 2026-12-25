@@ -1,4 +1,4 @@
-**/src/main/resources/application.properties
+
 
 # Java / Maven
 **/target/
@@ -25,4 +25,3 @@ application-local.properties
 Thumbs.db
 
 # Local database credentials
-**/src/main/resources/application.properties
